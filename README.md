@@ -7,13 +7,8 @@ A 32-bit RISC-V (RV32I) processor with support for 37 base-integer Instructions 
 ## Features
 
 - 5-stage pipeline: IF → ID → EX → MEM → WB
-- Data forwarding (EX-MEM and MEM-WB bypass paths)
-- Load-use hazard detection with automatic 1-cycle stall
-- Branch resolution in EX stage with 2-cycle flush (BEQ, BNE, BLT, BGE, BLTU, BGEU)
-- JAL / JALR with PC+4 writeback
-- LUI / AUIPC via dedicated ALUSrcA muxing
-- Byte-granular loads and stores (LB, LH, LBU, LHU, LW / SB, SH, SW)
-- Same-cycle register file write-to-read forwarding
+- Data forwarding pathway
+- hazard detection 
 
 ---
 
